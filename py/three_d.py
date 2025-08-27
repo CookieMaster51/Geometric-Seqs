@@ -43,7 +43,7 @@ Zi = np.clip(Zi, -1, 1)
 Zr = np.clip(Zr, -1, 1)
 
 ax.plot_surface(X, Y, Zi, rstride=25,cstride=25)
-ax.scatter(x_zeros, y_zeros, z_zeros, color='red', s=10)
+ax.scatter(x_zeros, y_zeros, color='red', s=10)
 
 ax.set_xlabel('Re')
 ax.set_ylabel('Im')
@@ -105,7 +105,7 @@ for xind, xval in enumerate(X[0]):
             to_plot_y.append(Y[yind][xind])
 
 
-ax.scatter(to_plot_y, to_plot_x, s=0.1, color="red")
+ax.scatter(to_plot_y, to_plot_x, s=0.1, color="red") # type: ignore Its actually wrong type hinting XD
 
 # ax = fig.add_subplot(122, projection='3d', computed_zorder=False)
 # ax.set_zlim3d(-1, 1)

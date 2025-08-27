@@ -53,8 +53,8 @@ for xind, xval in enumerate(X[0]):
                     pass
 
         else:
-            to_plot_x.append(xval + delta[0]/(2*RESOLUTION))
-            to_plot_y.append(Y[yind][xind] + delta[1]/(2*RESOLUTION))
+            to_plot_x.append(xval)
+            to_plot_y.append(Y[yind][xind])
 
 fig = plt.figure()
 ax = fig.add_subplot(111)
@@ -89,8 +89,8 @@ for xind, xval in enumerate(X[0]):
                     pass
 
         else:
-            to_plot_x.append(xval + delta[0]/(2*RESOLUTION))
-            to_plot_y.append(Y[yind][xind] + delta[1]/(2*RESOLUTION))
+            to_plot_x.append(xval)
+            to_plot_y.append(Y[yind][xind])
 
 ax.scatter(to_plot_y, to_plot_x, 0.2, "red")
 
@@ -103,7 +103,9 @@ ax.scatter(xs, ys, s=0.05)
 plt.gca().legend(("Im", "Re", "Shifted roots of unity"), loc="upper right")
 plt.gca().set_xlabel("Re")
 plt.gca().set_ylabel("Im")
-ax.axes.set_aspect("equal")
+axes = ax.axes
+if axes:
+    axes.set_aspect("equal")
 plt.title("Zero Contours of z^13 - z^12 + 0.02")
 
 plt.show()
