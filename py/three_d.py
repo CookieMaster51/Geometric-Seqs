@@ -105,7 +105,7 @@ for xind, xval in enumerate(X[0]):
             to_plot_y.append(Y[yind][xind])
 
 
-ax.scatter(to_plot_y, to_plot_x, s=0.1, color="red") # type: ignore Its actually wrong type hinting XD
+ax.scatter(to_plot_y, to_plot_x, s=0.1, color="red") # type: ignore Type is wrong in def XD
 
 # ax = fig.add_subplot(122, projection='3d', computed_zorder=False)
 # ax.set_zlim3d(-1, 1)
